@@ -1,0 +1,10 @@
+{% for i in movies %}
+<h1>Title:{{i.title | upper}}</h1>
+<p>Summery:{{i.summery | default:"No data is there"}}</p>
+<p>Year:{{i.year}}</p>
+{% if i.sucess %}
+<p>movie here good</p>
+{% else %}
+<p>movie not good</p>
+{% endif %}
+{% endfor %}
